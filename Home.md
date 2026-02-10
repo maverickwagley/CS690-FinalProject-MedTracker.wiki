@@ -28,21 +28,21 @@ This software exists to assist in and simplify the tracking of personal medical 
 
 
 # Use Cases
-1. UC1:
-> * FR1.1:
-> * FR1.2:
-2. UC2:
-> * FR2.1:
-> * FR2.2:
-3. UC3:
-> * FR3.1:
-> * FR3.2:
-4. UC4:
-> * FR4.1:
-> * FR4.2:
-5. UC5:
-> * FR5.1:
-> * FR5.2:
+1. UC1: Track Medications Taken
+> * FR1.1: A user can view a list of medications with each one indicating if it has been taken.
+> * FR1.2: A user can edit the list of medications to indicate if each has been taken.
+2. UC2: Log Symptoms Experienced
+> * FR2.1: Give a field to enter the time/date and a description of the symptom.
+> * FR2.2: Display a list of historical entries that can be read.
+3. UC3: Receive Reminders for Upcoming Appointments When the App is Opened and Closed
+> * FR3.1: Receive a reminder of nearest upcoming appointment when app is opened and as it's being closed.
+> * FR3.2: Give a field to enter an upcoming appointment.
+4. UC4: Manage Users, Medication, and Appointments
+> * FR4.1: A user can manage the list of medications taken
+> * FR4.2: A user can manage the list of upcoming appointments.
+5. UC5: View Historical Entries of each category
+> * FR5.1: A user can view a list of symptom logs
+> * FR5.2: A user can view a list of medication-taken logs
 
 # Nonfunctional Requirements
 
