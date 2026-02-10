@@ -28,3 +28,29 @@ This software exists to assist in and simplify the tracking of personal medical 
 
 
 # Use Cases
+1. UC1:
+> * FR1.1:
+> * FR1.2:
+2. UC2:
+> * FR2.1:
+> * FR2.2:
+3. UC3:
+> * FR3.1:
+> * FR3.2:
+4. UC4:
+> * FR4.1:
+> * FR4.2:
+5. UC5:
+> * FR5.1:
+> * FR5.2:
+
+# Nonfunctional Requirements
+
+
+# Constraints
+1. The UI will be console based.
+2. The program will use the latest version of dotnet.
+
+# Prioritization
+
+
