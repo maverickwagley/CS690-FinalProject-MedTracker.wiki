@@ -1,9 +1,3 @@
-# Business Requirement
-Welcome to the CS690-FinalProject-MedTracker wiki!
-
-# Use Cases
-
-
 # Scenario
 
 A Day in the Life of Olivia 
@@ -27,3 +21,10 @@ Later in the day, Olivia feels a headache coming on. She wonders if it’s relat
 Evening 
 
 As Olivia winds down for bed, she feels frustrated with how scattered her health notes are. “If I had a simple tool to track my medications, log symptoms, and remind me of doctor’s appointments, I’d feel so much more in control,” she resolves. 
+
+
+# Business Requirement
+This software exists to assist in and simplify the tracking of personal medical events and routines. 
+
+
+# Use Cases
