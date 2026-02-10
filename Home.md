@@ -1,7 +1,10 @@
-# Welcome to the CS690-FinalProject-MedTracker wiki!
+# Welcome 
+Welcome to the CS690-FinalProject-MedTracker wiki!
 
 
-# Scenario: A Day in the Life of Olivia 
+# Scenario
+
+A Day in the Life of Olivia 
 
 Morning 
 
