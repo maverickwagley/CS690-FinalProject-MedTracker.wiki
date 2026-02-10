@@ -1,5 +1,7 @@
-# Welcome 
+# Business Requirement
 Welcome to the CS690-FinalProject-MedTracker wiki!
+
+# Use Cases
 
 
 # Scenario
