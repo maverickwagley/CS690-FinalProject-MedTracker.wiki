@@ -45,12 +45,24 @@ This software exists to assist in and simplify the tracking of personal medical 
 > * FR5.2: A user can view a list of medication-taken logs
 
 # Nonfunctional Requirements
-
+1. NFR1: Robustness - The program is capable of handling any user input without failure. 
 
 # Constraints
 1. The UI will be console based.
 2. The program will use the latest version of dotnet.
 
 # Prioritization
+1. NFR1 - Handle Any Input
+This is my first priority because if a user continually runs into bugs, they simply will not use the app. The user shouldn't be able to accidently break the app.
+2. UC3 - Manage Users, Medication, and Appointments
+This is my second priority because the user will not be able to fulfill the other UC without this.
+3. UC1 - Track meds taken
+This is my third priority because it was listed first in the use cases final statement.
+4. UC2
+This is my fourth priority because it was listed second in the use cases final statement.
+5. UC3
+This is my fifth priority because it was listed last in the use cases final statement.
+6. UC5 - View Historical Entries of each category
+This is my sixth priority because it does not stop the user from fulfilling the main use cases.
 
 
