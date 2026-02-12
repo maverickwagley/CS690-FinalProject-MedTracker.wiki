@@ -27,7 +27,7 @@ As Olivia winds down for bed, she feels frustrated with how scattered her health
 This software exists to assist in and simplify the tracking of personal medical events and routines. 
 
 
-# Use Cases
+# Use Cases/Functional Requirements
 1. UC1: Track Medications Taken
 > * FR1.1: A user can view a list of medications with each one indicating if it has been taken.
 > * FR1.2: A user can edit the list of medications to indicate if each has been taken.
