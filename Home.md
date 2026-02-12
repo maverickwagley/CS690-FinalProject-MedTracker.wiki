@@ -51,6 +51,9 @@ This software exists to assist in and simplify the tracking of personal medical 
 1. The UI will be console based.
 2. The program will use the latest version of dotnet.
 
+# Prototype
+<img width="770" height="695" alt="medtracker-prototype-fullview" src="https://github.com/user-attachments/assets/7d5a90fc-5943-47f7-86f4-baa67ef00677" />
+
 # Prioritization
 1. NFR1 - Handle Any Input
 This is my first priority because if a user continually runs into bugs, they simply will not use the app. The user shouldn't be able to accidently break the app.
