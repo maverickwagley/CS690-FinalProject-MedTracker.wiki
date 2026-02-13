@@ -35,8 +35,8 @@ This software exists to assist in and simplify the tracking of personal medical 
 > * FR2.1: Give a field to enter the time/date and a description of the symptom.
 > * FR2.2: Display a list of historical entries that can be read.
 3. UC3: Receive Reminders for Upcoming Appointments When the App is Opened and Closed
-> * FR3.1: Receive a reminder of nearest upcoming appointment when app is opened and as it's being closed.
-> * FR3.2: Give a field to enter an upcoming appointment.
+> * FR3.1: Receive a reminder of nearest upcoming appointment when app is opened.
+> * FR3.2: Receive a reminder of nearest upcoming appointment when app is closed.
 4. UC4: Manage Users, Medication, and Appointments
 > * FR4.1: A user can manage the list of medications taken
 > * FR4.2: A user can manage the list of upcoming appointments.
