@@ -24,7 +24,7 @@ As Olivia winds down for bed, she feels frustrated with how scattered her health
 
 
 # Business Requirement
-This software exists to assist in and simplify the tracking of personal medical events and routines. 
+This software exists to assist in and simplify the tracking of personal medical events and routines through a text based interface. 
 
 
 # Use Cases/Functional Requirements
