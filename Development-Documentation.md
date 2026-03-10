@@ -1,4 +1,4 @@
-### About the Development of this Application
+### Development Information
 
 This application is a console based app designed for tracking a single users personal medical information. It is a text based console app only, with no graphical user interface.
 
