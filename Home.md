@@ -34,7 +34,7 @@ This software exists to assist in and simplify the tracking of personal medical 
 > * FR1.3: A user can remove medication from the list.
 2. UC2: Log Symptoms Experienced
 > * FR2.1: Give a field to enter the time/date and a description of the symptom.
-> * FR2.2: Display a list of historical entries that can be read.
+> * FR2.2: Display a list of historical symptom logs that can be read.
 3. UC3: Receive Reminders for Upcoming Appointments When the App is Opened and Closed
 > * FR3.1: Receive a reminder of nearest upcoming appointment when app is opened.
 > * FR3.2: Receive a reminder of nearest upcoming appointment when app is closed.
