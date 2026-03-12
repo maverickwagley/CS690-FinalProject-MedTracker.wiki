@@ -30,7 +30,8 @@ This software exists to assist in and simplify the tracking of personal medical 
 # Use Cases/Functional Requirements
 1. UC1: Track Medications Taken
 > * FR1.1: A user can view a list of medications.
-> * FR1.2: A user can edit the list of medications.
+> * FR1.2: A user can add medication to the list.
+> * FR1.3: A user can remove medication from the list.
 2. UC2: Log Symptoms Experienced
 > * FR2.1: Give a field to enter the time/date and a description of the symptom.
 > * FR2.2: Display a list of historical entries that can be read.
