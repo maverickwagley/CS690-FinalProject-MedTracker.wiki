@@ -10,26 +10,35 @@ Select Yes to overwrite the username of the application.
 
 # Manage Medication
 From the home menu, select the Medications option to view and edit your daily meds.
+<img width="327" height="115" alt="main-menu" src="https://github.com/user-attachments/assets/ea7ed39a-008d-4094-9b4a-e4bf83564bd0" />
 
-<img width="283" height="119" alt="meds1" src="https://github.com/user-attachments/assets/4f22eb36-859a-4d42-936c-ea554bb05477" />
-
+## View Medication
 Select the View option to view your list of daily medications.
+<img width="202" height="74" alt="view-daily-meds" src="https://github.com/user-attachments/assets/b3b81284-0d72-4bcb-9b6f-b7c5f4ab440a" />
 
-<img width="180" height="89" alt="meds2" src="https://github.com/user-attachments/assets/169c2755-f38d-4a4a-b006-0c83b1102f2e" />
-
+## Add Medication
 Select the Add option to add new medications to your list of daily meds.
+<img width="238" height="91" alt="select-add-daily-med" src="https://github.com/user-attachments/assets/8aa0e9b8-a177-414b-8ac9-5ab1f99366c7" />
+Enter the name of the medication you want to add.
+<img width="314" height="65" alt="add-daily-med" src="https://github.com/user-attachments/assets/1b3bf885-353a-4681-ab12-0dcf98ae09b0" />
 
-<img width="285" height="95" alt="meds3" src="https://github.com/user-attachments/assets/3f969f08-f33f-4889-858d-5f3ee5c74990" />
+## Remove Medication
+Select the Remove option to remove a medication from you list of daily meds.
+<img width="236" height="86" alt="select-remove-daily-med" src="https://github.com/user-attachments/assets/dae4afce-addb-4cd0-a134-42cadfea210c" />
+Select the medication you want to remove. It will be taken off of your list of daily meds.
+<img width="298" height="83" alt="remove-daily-med" src="https://github.com/user-attachments/assets/02a8ee2f-cda5-4641-9400-fc055d77c27c" />
 
 # Manage Symptoms
 From the home menu, select the Symptoms option to manage log and view your symptoms.
+<img width="236" height="96" alt="select-symptoms" src="https://github.com/user-attachments/assets/6b379afc-c479-4289-8c06-cd5829548bce" />
 
-<img width="283" height="116" alt="syms1" src="https://github.com/user-attachments/assets/0f3fb781-9be4-4617-99b7-5e364e5d65ad" />
-
+## View Symptoms
 Select the View option to view your symptom experiences.
+<img width="237" height="77" alt="select-view-previous-symptom" src="https://github.com/user-attachments/assets/ca153a00-701b-4b89-9888-0f18807bb843" />
+Here you can view your previous symptoms that you've logged.
+<img width="473" height="91" alt="view-previous-symptoms" src="https://github.com/user-attachments/assets/8b624db6-3b19-416b-8e74-d8bfeb220311" />
 
-<img width="281" height="86" alt="syms2" src="https://github.com/user-attachments/assets/5fa01c24-5e4d-4119-b770-5fffa5389668" />
-
+## Log Symptoms
 Select the Log option to log a new symptom experience.
 
 <img width="281" height="83" alt="syms3" src="https://github.com/user-attachments/assets/a62f1145-fe12-4f4a-9d29-9da168da9d60" />
