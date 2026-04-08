@@ -59,6 +59,10 @@ Select the Log option to log a new symptom experience.
 
 <img width="250" height="75" alt="select-log-symptom" src="https://github.com/user-attachments/assets/f5d50c83-c4e0-4064-8f3a-e1dfcaeda6c7" />
 
+Give a short title to the symptom experience.
+
+<img width="329" height="68" alt="name-symptom" src="https://github.com/user-attachments/assets/96c66303-4818-4581-b672-783d15618d84" />
+
 Describe the symptom experience.
 
 <img width="303" height="56" alt="describe-new-symptom" src="https://github.com/user-attachments/assets/44876029-2a47-4e14-ae89-ccd122bc3c19" />
