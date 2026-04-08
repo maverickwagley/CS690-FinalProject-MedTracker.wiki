@@ -72,17 +72,34 @@ From the home menu, select the Appointments option to manage your upcoming appoi
 
 <img width="278" height="110" alt="apps1" src="https://github.com/user-attachments/assets/4a0ff55f-b3c1-4a46-be32-7a4c330f0983" />
 
-## Add Appointments
 
+## View Appointments
 Select the View option to view your upcoming appointments.
 
-<img width="281" height="89" alt="apps2" src="https://github.com/user-attachments/assets/ca6996d2-714f-4fb8-a239-5a0c97b0a877" />
+<img width="248" height="83" alt="select-view-upcoming-appointment" src="https://github.com/user-attachments/assets/12eb9102-a882-4a15-9ee3-b19bf887095e" />
 
+See your upcoming appointments in a grid display. 
+<img width="270" height="83" alt="view-upcoming-appointments" src="https://github.com/user-attachments/assets/7dd211a2-ed38-47e1-8431-74b71854cc8c" />
+
+## Add Appointments
 Select the Add option to add a new appointment.
 
 <img width="287" height="89" alt="apps3" src="https://github.com/user-attachments/assets/a3930a53-2787-4a86-a334-736ed6bec064" />
 
-## Remove Appointments
+Give a name to the upcoming appointment.
 
-<img width="244" height="83" alt="select-remove-upcoming-appointment" src="https://github.com/user-attachments/assets/fddff041-7001-47f0-af3f-cc8f7efe2419" />
+<img width="301" height="51" alt="add-upcoming-appointment" src="https://github.com/user-attachments/assets/fb89e71f-f376-444d-82ed-41bd1f0a8780" />
 
+Give the date for the upcoming appointment. 
+
+<img width="343" height="53" alt="date-upcoming-appointment" src="https://github.com/user-attachments/assets/9efe88be-05a4-40c6-bb79-cde14818831b" />
+
+## Remove Appoint
+
+Select remove to remove an upcoming appointment. 
+
+<img width="244" height="83" alt="select-remove-upcoming-appointment" src="https://github.com/user-attachments/assets/591cf768-640f-4bf8-bdd7-6f907ddfca6f" />
+
+Select an appointment from the list to remove.
+
+<img width="227" height="67" alt="remove-appointment" src="https://github.com/user-attachments/assets/c7a04f00-f744-4fbf-ab6c-76c8e66298fb" />
