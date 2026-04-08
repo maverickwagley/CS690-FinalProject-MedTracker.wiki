@@ -57,7 +57,11 @@ Here you can view your previous symptoms that you've logged.
 ## Log Symptoms
 Select the Log option to log a new symptom experience.
 
-<img width="281" height="83" alt="syms3" src="https://github.com/user-attachments/assets/a62f1145-fe12-4f4a-9d29-9da168da9d60" />
+<img width="250" height="75" alt="select-log-symptom" src="https://github.com/user-attachments/assets/f5d50c83-c4e0-4064-8f3a-e1dfcaeda6c7" />
+
+Describe the symptom experience.
+
+<img width="303" height="56" alt="describe-new-symptom" src="https://github.com/user-attachments/assets/44876029-2a47-4e14-ae89-ccd122bc3c19" />
 
 # Manage Appointments
 From the home menu, select the Appointments option to manage your upcoming appointments.
