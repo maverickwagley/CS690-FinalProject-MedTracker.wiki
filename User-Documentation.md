@@ -94,7 +94,7 @@ Give the date for the upcoming appointment.
 
 <img width="343" height="53" alt="date-upcoming-appointment" src="https://github.com/user-attachments/assets/9efe88be-05a4-40c6-bb79-cde14818831b" />
 
-## Remove Appoint
+## Remove Appointment
 
 Select remove to remove an upcoming appointment. 
 
