@@ -103,3 +103,11 @@ Select remove to remove an upcoming appointment.
 Select an appointment from the list to remove.
 
 <img width="227" height="67" alt="remove-appointment" src="https://github.com/user-attachments/assets/c7a04f00-f744-4fbf-ab6c-76c8e66298fb" />
+
+
+# Reminders
+
+You receive reminders for you next coming appointment whenever the app opens and closes.
+
+<img width="317" height="127" alt="appointment-reminder" src="https://github.com/user-attachments/assets/98262800-08c4-487f-a795-65512529a307" />
+
